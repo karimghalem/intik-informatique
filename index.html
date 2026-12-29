@@ -10274,5 +10274,10 @@ function intikAvis(){var n=document.getElementById('avisNom').value;var c=docume
 <script>
 function intikFidele(){var n=document.getElementById('fidNom').value;var t=document.getElementById('fidTel').value;var w=document.getElementById('fidWilaya').value;var ms=document.getElementById('fidMessenger').value;if(!n||!t){alert('حط الاسم ورقم الهاتف');return}var m='⭐ تسجيل متابع وفي — INTIK\nالاسم: '+n+'\nالهاتف: '+t+(w?'\nالولاية/الحي: '+w:'')+(ms?'\nالمسنجر: '+ms:'');try{localStorage.setItem('intik-fidele',n)}catch(e){}window.open('https://wa.me/213558272335?text='+encodeURIComponent(m),'_blank')}
 </script>
+
+<style>
+.intik-fideles input,.intik-avis input,.intik-avis textarea,.intik-avis select{background:#ffffff !important;color:#000000 !important;-webkit-text-fill-color:#000000 !important;caret-color:#000}
+.intik-fideles input::placeholder,.intik-avis input::placeholder,.intik-avis textarea::placeholder{color:#555555 !important;opacity:1 !important}
+</style>
 </body>
 </html>
