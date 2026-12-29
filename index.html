@@ -10266,12 +10266,13 @@ function intikAvis(){var n=document.getElementById('avisNom').value;var c=docume
 <input id="fidNom" placeholder="الاسم واللقب">
 <input id="fidTel" placeholder="رقم الهاتف" inputmode="tel">
 <input id="fidWilaya" placeholder="الولاية / الحي">
+<input id="fidMessenger" placeholder="رابط المسنجر ولا اسمك في فايسبوك — باش يوصلك الجديد">
 <button onclick="intikFidele()">⭐ نسجل روحي من الأوفياء</button>
 <p style="font-size:13px;opacity:.85">التسجيل يوصل للبيرو في الواتساب، بلا ما يتنشر رقمك</p>
 </div>
 </section>
 <script>
-function intikFidele(){var n=document.getElementById('fidNom').value;var t=document.getElementById('fidTel').value;var w=document.getElementById('fidWilaya').value;if(!n||!t){alert('حط الاسم ورقم الهاتف');return}var m='⭐ تسجيل متابع وفي — INTIK\nالاسم: '+n+'\nالهاتف: '+t+(w?'\nالولاية/الحي: '+w:'');try{localStorage.setItem('intik-fidele',n)}catch(e){}window.open('https://wa.me/213558272335?text='+encodeURIComponent(m),'_blank')}
+function intikFidele(){var n=document.getElementById('fidNom').value;var t=document.getElementById('fidTel').value;var w=document.getElementById('fidWilaya').value;var ms=document.getElementById('fidMessenger').value;if(!n||!t){alert('حط الاسم ورقم الهاتف');return}var m='⭐ تسجيل متابع وفي — INTIK\nالاسم: '+n+'\nالهاتف: '+t+(w?'\nالولاية/الحي: '+w:'')+(ms?'\nالمسنجر: '+ms:'');try{localStorage.setItem('intik-fidele',n)}catch(e){}window.open('https://wa.me/213558272335?text='+encodeURIComponent(m),'_blank')}
 </script>
 </body>
 </html>
